@@ -13,7 +13,7 @@ Here's an honest comparison, not a takedown.
 
 | | LensFlow | Pixieset |
 |---|---|---|
-| Free tier | 3 GB, 1 active gallery | 3 GB |
+| Free tier | 5 GB, 3 active galleries | 3 GB |
 | Entry paid tier | Starter — $12/mo, 100 GB, CRM + booking + invoicing included | Basic — $10/mo, 10 GB |
 | Mid tier | Studio — $29/mo, 500 GB, + store + website builder + custom domain | Plus — $20/mo, 100 GB |
 | Higher tier | Team — $59/mo, 1 TB, 5 team seats, priority support | Pro — $30/mo, 1 TB |

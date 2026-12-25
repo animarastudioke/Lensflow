@@ -286,11 +286,12 @@ export async function createGallery(formData: FormData) {
   // server-side, not just hidden in the UI.
   const galleryQuota = await canCreateGallery(membership.studio_id)
   if (!galleryQuota.allowed) {
-    throw new Error(galleryQuota.reason)
+    // Returned, not thrown: Next.js redacts thrown server action messages in production.
+    return { error: galleryQuota.reason }
   }
 
   if (validated.custom_domain && !(await hasEntitlement(membership.studio_id, 'custom_domain'))) {
-    throw new Error('Custom domains require an upgraded plan.')
+    return { error: 'Custom domains require an upgraded plan.' }
   }
 
   // Hash password if provided

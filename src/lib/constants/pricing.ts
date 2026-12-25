@@ -32,10 +32,10 @@ export const PRICING_TIERS: PricingTier[] = [
     name: 'Free',
     priceUsd: 0,
     priceKes: 0,
-    storage: '3 GB storage',
+    storage: '5 GB storage',
     description: 'Try the gallery experience with no commitment.',
     features: [
-      '1 active gallery',
+      '3 active galleries',
       'View & favorite photos',
       'LensFlow branding on galleries',
       'No credit card required',
@@ -96,7 +96,7 @@ export const PRICING_FAQ = [
   {
     question: 'Is there a free plan?',
     answer:
-      'Yes. LensFlow has a free plan with 3GB of storage so you can try client galleries at no cost — no credit card required. Paid plans unlock full-resolution downloads, booking, payments, and more storage as you grow.',
+      'Yes. LensFlow has a free plan with 5GB of storage so you can try client galleries at no cost — no credit card required. Paid plans unlock full-resolution downloads, booking, payments, and more storage as you grow.',
   },
   {
     question: 'Can I change plans later?',

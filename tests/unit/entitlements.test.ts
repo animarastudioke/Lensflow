@@ -42,7 +42,7 @@ describe('getStorageStatus', () => {
 })
 
 // Plan fixtures mirroring the live plan catalog (supabase/migrations/016 +
-// 024's storage-limit correction): Free 3GB, Starter 100GB, Studio 500GB,
+// 024's storage-limit correction, Free raised by 045): Free 5GB, Starter 100GB, Studio 500GB,
 // Team 1TB. Kept here (not imported from the DB) so these tests stay
 // dependency-free per-tier assertions of the product spec itself, not of
 // whatever happens to be seeded live.
@@ -51,8 +51,8 @@ const PLAN_FIXTURES: Record<'free' | 'starter' | 'studio' | 'team', Plan> = {
     slug: 'free',
     name: 'Free',
     priceCents: 0,
-    storageLimitBytes: 3 * 1024 ** 3,
-    maxActiveGalleries: 1,
+    storageLimitBytes: 5 * 1024 ** 3,
+    maxActiveGalleries: 3,
     maxTeamSeats: 1,
     showPoweredByBadge: true,
   }),
@@ -108,15 +108,15 @@ const PLAN_FIXTURES: Record<'free' | 'starter' | 'studio' | 'team', Plan> = {
 }
 
 describe('plan tiers (spec matrix)', () => {
-  it('Free: 3GB, 1 active gallery, 1 seat, no paid features', () => {
+  it('Free: 5GB, 3 active galleries, 1 seat, no paid features', () => {
     const free = PLAN_FIXTURES.free
-    expect(free.storageLimitBytes).toBe(3 * 1024 ** 3)
-    expect(free.maxActiveGalleries).toBe(1)
+    expect(free.storageLimitBytes).toBe(5 * 1024 ** 3)
+    expect(free.maxActiveGalleries).toBe(3)
     expect(free.maxTeamSeats).toBe(1)
     for (const key of ['original_download', 'bulk_download', 'store', 'website_builder', 'custom_domain', 'payments', 'booking', 'crm'] as const) {
       expect(planHasEntitlement(free, key)).toBe(false)
     }
-    expect(getStorageStatus(3 * 1024 ** 3, free.storageLimitBytes)).toBe('over_quota')
+    expect(getStorageStatus(5 * 1024 ** 3, free.storageLimitBytes)).toBe('over_quota')
   })
 
   it('Starter (Solo): 100GB, unlimited galleries, downloads/booking/CRM/payments, no store/website/custom domain, no extra seats', () => {
@@ -169,8 +169,8 @@ function makePlan(overrides: Partial<Plan> = {}): Plan {
     priceCents: 0,
     currency: 'USD',
     billingInterval: 'month',
-    storageLimitBytes: 3 * 1024 ** 3,
-    maxActiveGalleries: 1,
+    storageLimitBytes: 5 * 1024 ** 3,
+    maxActiveGalleries: 3,
     maxTeamSeats: 1,
     canDownloadOriginals: false,
     canBulkDownload: false,
