@@ -57,7 +57,12 @@ export function NewGalleryForm({ studioSlug, clients, initialClientId }: NewGall
     formData.set('allow_favorites', String(allowFavorites))
 
     try {
-      await createGallery(formData)
+      const result = await createGallery(formData)
+      if (result?.error) {
+        setError(result.error)
+        toast.error(result.error)
+        setIsSubmitting(false)
+      }
     } catch (err) {
       if (err instanceof Error && err.message !== 'NEXT_REDIRECT') {
         setError(err.message || 'Failed to create gallery')

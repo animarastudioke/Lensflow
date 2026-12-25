@@ -247,7 +247,7 @@ Eyebrow: **"Early access"**. H2: **"Built with photographers, for photographers"
 9. **Can I manage a team?** — "Yes. Invite second shooters, editors, or studio managers with role-based permissions on your projects."
 10. **Can clients book sessions?** — "Yes. Clients can see your availability, choose a package and time, and complete their booking online."
 11. **How much does LensFlow cost?** — "Paid plans start at $12/month, with a free plan also available — see our pricing page for the full breakdown of what's included at each tier."
-12. **Is there a free plan?** — "Yes. LensFlow has a free plan with 3GB of storage so you can try client galleries at no cost — no credit card required. Paid plans unlock full-resolution downloads, booking, payments, and more storage as you grow."
+12. **Is there a free plan?** — "Yes. LensFlow has a free plan with 5GB of storage so you can try client galleries at no cost — no credit card required. Paid plans unlock full-resolution downloads, booking, payments, and more storage as you grow."
 
 Eyebrow: **"FAQ"**. H2: **"Frequently asked questions"**. Also feeds `StructuredData`'s `FAQPage` JSON-LD in `page.tsx` (every Q/A pair is duplicated into schema.org markup).
 **CTA:** None (accordion items aren't links).

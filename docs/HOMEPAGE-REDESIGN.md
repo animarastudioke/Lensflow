@@ -114,7 +114,7 @@ As composed in `page.tsx`, in exact order:
 
 | Plan | Price | Storage | Highlighted |
 |---|---|---|---|
-| Free | $0/mo | 3 GB | — |
+| Free | $0/mo | 5 GB | — |
 | Starter | $12/mo | 100 GB | — |
 | Studio | $29/mo | 500 GB | "Most popular" |
 | Team | $59/mo | 1 TB | — |

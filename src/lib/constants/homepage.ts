@@ -132,7 +132,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   { question: 'Can I manage a team?', answer: 'Yes. Invite second shooters, editors, or studio managers with role-based permissions on your projects.' },
   { question: 'Can clients book sessions?', answer: 'Yes. Clients can see your availability, choose a package and time, and complete their booking online.' },
   { question: 'How much does LensFlow cost?', answer: 'Paid plans start at $12/month, with a free plan also available — see our pricing page for the full breakdown of what’s included at each tier.' },
-  { question: 'Is there a free plan?', answer: 'Yes. LensFlow has a free plan with 3GB of storage so you can try client galleries at no cost — no credit card required. Paid plans unlock full-resolution downloads, booking, payments, and more storage as you grow.' },
+  { question: 'Is there a free plan?', answer: 'Yes. LensFlow has a free plan with 5GB of storage so you can try client galleries at no cost — no credit card required. Paid plans unlock full-resolution downloads, booking, payments, and more storage as you grow.' },
 ]
 
 export const PAYMENT_METHODS = [
